@@ -1,5 +1,10 @@
 const projects = [
   {
+    title: 'Handshake Project Write-up Skill',
+    description: 'An AI skill that turns messy project notes into a 500-character Handshake write-up, tested on fresh cases.',
+    href: 'https://github.com/Akshay-professor/handshake-project-writeup',
+  },
+  {
     title: 'ShelfSwap Support Agent',
     description: 'A refund agent with code guardrails that went from 3/8 to 8/8.',
     href: 'https://lambent-mooncake-e4fd09.netlify.app/',
@@ -47,6 +52,7 @@ export default function Page() {
           <p className="intro-kicker">What I do</p>
           <h2 id="intro-title">I build and test AI agents.</h2>
           <p className="intro-copy">Guardrails, evals, browser tests and self-checking loops.</p>
+          <p className="site-source">The code for this site is <a href="https://github.com/Akshay-professor/akshay-ai-portfolio" target="_blank" rel="noreferrer">on GitHub</a>.</p>
         </section>
 
         <section className="work" aria-labelledby="work-title">
@@ -55,7 +61,7 @@ export default function Page() {
               <p className="eyebrow">HANDSHAKE’S AI SKILLS STUDIO</p>
               <h2 id="work-title">Selected projects</h2>
             </div>
-            <span className="project-count">6 projects</span>
+            <span className="project-count">7 projects</span>
           </div>
           <div className="project-grid">
             {projects.map((project) => (
