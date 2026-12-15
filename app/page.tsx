@@ -89,6 +89,7 @@ export default function Page() {
             <a href="https://github.com/Akshay-professor" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
             <a href="https://app.joinhandshake.com/profiles/6amqnn" target="_blank" rel="noreferrer">Handshake <span aria-hidden="true">↗</span></a>
           </nav>
+          <p className="site-credit">Built with v0, run from my own terminal.</p>
         </footer>
       </div>
     </main>

@@ -70,6 +70,7 @@
 .project-link span, .contact-links span { transition: transform 160ms ease; }
 .project-card:hover .project-link span, .contact-links a:hover span { transform: translate(2px, -2px); }
 .contact { display: flex; flex-direction: column; gap: 1rem; justify-content: space-between; margin-top: 3rem; padding: 1.7rem 0 0.5rem; border-top: 1px solid var(--border); }
+.site-credit { flex-basis: 100%; margin: 0; padding-top: 0.5rem; color: var(--muted); font-size: 0.8rem; line-height: 1.5; text-align: center; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 .contact-links a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: 0.65rem; background: var(--card); font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: border-color 160ms ease, color 160ms ease; }
 .contact-links a:hover { border-color: var(--primary); color: var(--primary); }
@@ -77,5 +78,5 @@
 @media (min-width: 640px) {
   .calling-card { padding: 3.5rem 2rem 2.5rem; }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .contact { flex-direction: row; align-items: center; }
+  .contact { flex-direction: row; flex-wrap: wrap; align-items: center; }
 }
