@@ -52,6 +52,7 @@ export default function Page() {
           <p className="intro-kicker">What I do</p>
           <h2 id="intro-title">I build and test AI agents.</h2>
           <p className="intro-copy">Guardrails, evals, browser tests and self-checking loops.</p>
+          <p className="site-source">The code for this site is <a href="https://github.com/Akshay-professor/akshay-ai-portfolio" target="_blank" rel="noreferrer">on GitHub</a>.</p>
         </section>
 
         <section className="work" aria-labelledby="work-title">
